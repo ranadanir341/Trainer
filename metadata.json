@@ -1,0 +1,8 @@
+{
+  "name": "ValoAim Companion",
+  "description": "A structured Valorant training, tracking, and AI-powered performance review system to help players climb ranks faster.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
